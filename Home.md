@@ -15,6 +15,9 @@ One of the samples is ![CAPTCHA](https://i.imgsafe.org/424d337027.jpg)
 
 ####3. Pages
 
+1. [Home](https://github.com/ahmdrz/CAPTCHA-reader/wiki)
+2. [Our CAPTCHA generator](https://github.com/ahmdrz/CAPTCHA-reader/wiki/Our-CAPTCHA-generator)
+3. [Second method `Image Processing`](https://github.com/ahmdrz/CAPTCHA-reader/wiki/Second-method)
 
 ***
 ### Note
