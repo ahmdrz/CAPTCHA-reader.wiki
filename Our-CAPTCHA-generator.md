@@ -56,6 +56,12 @@ Time to crack Cryptographic Key versus Key size
 As shown above, even with a supercomputer, it would take 1 billion billion years to crack the 128-bit AES key using brute force attack. This is more than the age of the universe (13.75 billion years). If one were to assume that a computing system existed that could recover a DES key in a second, it would still take that same machine approximately 149 trillion years to crack a 128-bit AES key.
 There are more interesting examples. The following snippet is a snapshot of one the technical papers from Seagate titled "128-bit versus 256-bit AES encryption" to explain why 128-bit AES is sufficient to meet future needs.
 
+
+
+So Nevermind :)
+
+
+
 ### 2. Read CAPTCHA using machine learning
 
 For start this method go to next page.
