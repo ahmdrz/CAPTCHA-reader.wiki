@@ -38,6 +38,23 @@ Maybe they use salt to make this hash code. Maybe this isn't a hash and this is 
 Yes ! We can break this encrypted text but we have not enough time. 
 So i use second method to read CAPTCHA.
 
+From eetimes : 
+>
+Faster supercomputer (as per Wikipedia): 10.51 Pentaflops = 10.51 x 1015 Flops [Flops = Floating point operations per second]
+No. of Flops required per combination check: 1000 (very optimistic but just assume for now)
+No. of combination checks per second = (10.51 x 1015) / 1000 = 10.51 x 1012
+No. of seconds in one Year = 365 x 24 x 60 x 60 = 31536000
+No. of Years to crack AES with 128-bit Key = (3.4 x 1038) / [(10.51 x 1012) x 31536000]
+                = (0.323 x 1026)/31536000
+                = 1.02 x 1018
+                = 1 billion billion years
+
+<img src="http://m.eet.com/media/1158621/aes_security_fig4.jpg"/>
+>
+Time to crack Cryptographic Key versus Key size
+As shown above, even with a supercomputer, it would take 1 billion billion years to crack the 128-bit AES key using brute force attack. This is more than the age of the universe (13.75 billion years). If one were to assume that a computing system existed that could recover a DES key in a second, it would still take that same machine approximately 149 trillion years to crack a 128-bit AES key.
+There are more interesting examples. The following snippet is a snapshot of one the technical papers from Seagate titled "128-bit versus 256-bit AES encryption" to explain why 128-bit AES is sufficient to meet future needs.
+
 ### 2. Read CAPTCHA using machine learning
 
 For start this method go to next page.
