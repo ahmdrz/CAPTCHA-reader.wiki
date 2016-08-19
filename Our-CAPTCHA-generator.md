@@ -32,6 +32,7 @@ After i decode urls :
 
 #### *From the like of encrypted text (the length and the characters) i think the encryption method is AES 256*
 #### But we haven't the key :)
+#### **Note** : The codes again encrypted with base64 method. ( because the last character `=` and the length)
 
 Yeah ! Of course ! There is a Relation between url and code ! But i don't know what is the relation between those.
 Maybe they use salt to make this hash code. Maybe this isn't a hash and this is a encrypted text. What is the key ?
