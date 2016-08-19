@@ -10,7 +10,7 @@ Now we know what is CAPTCHA ..
 
 ####2. What is our source for CAPTCHA s ?
 
-I useی [IAUN](student.iaun.ac.ir) for samples.
+I used [IAUN](student.iaun.ac.ir) for samples.
 One of the samples is ![CAPTCHA](https://i.imgsafe.org/424d337027.jpg)
 
 ####3. Pages
