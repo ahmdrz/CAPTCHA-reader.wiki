@@ -37,3 +37,4 @@ So i use second method to read CAPTCHA.
 
 ### 2. Read CAPTCHA using machine learning
 
+For start this method go to next page.
