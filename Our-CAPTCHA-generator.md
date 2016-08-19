@@ -1,10 +1,10 @@
-I use a CAPTCHA generator from my university login page.
-There is two method that i understand to break my university CAPTCHA.
+I used a CAPTCHA generator from my university's login page.
+The way I understand it, there are two ways to break this CAPTCHA.
 
 ### 1. Decode url of source image...
 ### 2. Read CAPTCHA using machine learning...
 
-Let's see what IAUN CAPTCHA works...
+Let's see how IAUN CAPTCHA works...
 
 ***
 
@@ -30,14 +30,17 @@ After i decode urls :
 |5D/yoyJi0eUpAK5cQkopcmBZZmSjEiueo2C3F3IWQCw=|35472|
 |5c/hxPrr2HINN0Sx8XgEjAPOxbYUlJD05HvGIP2Tw5I=|72835|
 
-#### *From the like of encrypted text (the length and the characters) i think the encryption method is AES 256*
+#### *From the look of encrypted text (the length and the characters) I think the encryption method is AES 256*
 #### But we haven't the key :)
 #### **Note** : The codes again encrypted with base64 method. ( because the last character `=` and the length)
 
-Yeah ! Of course ! There is a Relation between url and code ! But i don't know what is the relation between those.
-Maybe they use salt to make this hash code. Maybe this isn't a hash and this is a encrypted text. What is the key ?
-Yes ! We can break this encrypted text but we have not enough time. 
-So i use second method to read CAPTCHA.
+Yeah ! Of course ! There is a relation between url and code ! But i don't know what it is.
++ Maybe they use salt to make this hash code.
++ Maybe this isn't a hash and this is an encrypted text. What is the key ?
+
+Yes ! We can break this encrypted text but we have not enough time.
+
+*So* I used second method to read CAPTCHA.
 
 From eetimes : 
 >
