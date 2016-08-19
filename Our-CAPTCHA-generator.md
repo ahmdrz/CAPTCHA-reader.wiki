@@ -30,7 +30,7 @@ After i decode urls :
 |5D/yoyJi0eUpAK5cQkopcmBZZmSjEiueo2C3F3IWQCw=|35472|
 |5c/hxPrr2HINN0Sx8XgEjAPOxbYUlJD05HvGIP2Tw5I=|72835|
 
-#### * From the like of encrypted text (the length and the characters) i think the encryption method is AES 256 *
+#### *From the like of encrypted text (the length and the characters) i think the encryption method is AES 256*
 #### But we haven't the key :)
 
 Yeah ! Of course ! There is a Relation between url and code ! But i don't know what is the relation between those.
