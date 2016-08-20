@@ -35,7 +35,7 @@ In HSV color space machine can detect colors very easily and we can tell compute
 
 ### Image processing library
 
-> OpenCV (Open Source Computer Vision) is a library of programming functions mainly aimed at real-time computer vision, originally developed by Intel's research center in Nizhny Novgorod (Russia), later supported by Willow Garage and now maintained by Itseez .The library is cross-platform and free for use under the open-source BSD license.
+> [Wikipedia](https://en.wikipedia.org/wiki/OpenCV) OpenCV (Open Source Computer Vision) is a library of programming functions mainly aimed at real-time computer vision, originally developed by Intel's research center in Nizhny Novgorod (Russia), later supported by Willow Garage and now maintained by Itseez .The library is cross-platform and free for use under the open-source BSD license.
 
 You can see the source of opencv in [this](https://github.com/opencv/opencv) repo.
 
