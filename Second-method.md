@@ -1,4 +1,3 @@
-### Second method
 # Machine learning + Image processing
 
 Okay !
@@ -33,3 +32,11 @@ In the pictures according to table , you can see what is the different between H
 In all image processing that I did , If I want to detect colors first of all , I changed the color space to HSV.
 
 In HSV color space machine can detect colors very easily and we can tell computer to detect which colors , Dark red , Light red , Dark green , Light green , Thick blue , Haze blue and etc...
+
+### Image processing library
+
+> OpenCV (Open Source Computer Vision) is a library of programming functions mainly aimed at real-time computer vision, originally developed by Intel's research center in Nizhny Novgorod (Russia), later supported by Willow Garage and now maintained by Itseez .The library is cross-platform and free for use under the open-source BSD license.
+
+You can see the source of opencv in [this](https://github.com/opencv/opencv) repo.
+
+#### Let's going deeper in next page ...
