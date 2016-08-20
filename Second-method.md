@@ -30,6 +30,6 @@ I used HSV for my color space.
 
 In the pictures according to table , you can see what is the different between HSV and RGB
 
-In all image processing that i did , If I want to detect colors first of all , I changed the color space to HSV.
+In all image processing that I did , If I want to detect colors first of all , I changed the color space to HSV.
 
 In HSV color space machine can detect colors very easily and we can tell computer to detect which colors , Dark red , Light red , Dark green , Light green , Thick blue , Haze blue and etc...
